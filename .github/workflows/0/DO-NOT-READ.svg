@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 850" width="100%" style="background-color: #0d1117;">
+  <!-- Blank background -->
+  <rect width="1000" height="850" fill="#0d1117" />
+
+  <!-- Simple monospace text, raw and unformatted -->
+  <g font-family="'Courier New', Courier, monospace" font-size="16" fill="#c9d1d9" xml:space="preserve">
+    
+    <text x="50" y="60" fill="#ff7b72">⚠️ INTERNAL DOCUMENTATION - CLASSIFIED INFORMATION</text>
+    
+    <text x="50" y="110">Congratulations. You've made it past the README.</text>
+    <text x="50" y="140">If you're reading this, you've found my github, gone through my repositories,</text>
+    <text x="50" y="170">and made the questionable decision to investigate further.</text>
+
+    <text x="50" y="230">A few things you should know:</text>
+    <text x="50" y="260">- The code is always work in progress. So is the developer.</text>
+    <text x="50" y="290">- Every project is either going to revolutionize technology or remain unfinished at 3 AM.</text>
+    <text x="50" y="320">- Comments are more optimistic than the actual implementation.</text>
+    <text x="50" y="350">- The README has more confidence than the codebase.</text>
+    <text x="50" y="380">- Somewhere between doing everything, being social and having 8hrs of sleep,</text>
+    <text x="50" y="410">  everything is going wrong.</text>
+
+    <text x="50" y="460">Known dependencies:</text>
+    <text x="50" y="490">- Unrealistic ambitions</text>
+    <text x="50" y="520">- Excessive caffeine</text>
+    <text x="50" y="550">- Questionable sleep schedules</text>
+    <text x="50" y="580">- One functioning brain cell running at 100% utilization</text>
+
+    <text x="50" y="640">Security clearance: Insufficient.</text>
+
+    <text x="50" y="680">Final warning: If you've come this far, you're now a geek who goes through everything.</text>
+    <text x="50" y="710">There is no support team. No customer service. No warranty.</text>
+    <text x="50" y="740">So, if you've read this far, hit me up. We should probably talk about how you got here.</text>
+
+    <!-- Basic cursor -->
+    <rect x="50" y="780" width="10" height="18" fill="#c9d1d9">
+      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" />
+    </rect>
+    
+  </g>
+</svg>
