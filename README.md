@@ -15,11 +15,11 @@
 </picture>
 
 <p>
-  <a href="mailto:your-email@gmail.com">
+  <a href="mailto:ab12september@gmail.com">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-your--email%40gmail.com-1a1a1a?style=flat&logo=gmail&logoColor=c8943e&labelColor=4a3b5c" />
-      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Email-your--email%40gmail.com-ede8e0?style=flat&logo=gmail&logoColor=8b1a1a&labelColor=8a8d8f" />
-      <img src="https://img.shields.io/badge/Email-your--email%40gmail.com-ede8e0?style=flat&logo=gmail&logoColor=8b1a1a&labelColor=8a8d8f" height="20" alt="Email" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-ab12september%40gmail.com-1a1a1a?style=flat&logo=gmail&logoColor=c8943e&labelColor=4a3b5c" />
+      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Email-ab12september%40gmail.com-ede8e0?style=flat&logo=gmail&logoColor=8b1a1a&labelColor=8a8d8f" />
+      <img src="https://img.shields.io/badge/Email-ab12september%40gmail.com-ede8e0?style=flat&logo=gmail&logoColor=8b1a1a&labelColor=8a8d8f" height="20" alt="Email" />
     </picture>
   </a>
   <a href="https://github.com/SkeletonLucas?tab=repositories">
